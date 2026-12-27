@@ -32,35 +32,35 @@ programming, JavaScript, React, databases, or mobile development.
 I will focus on a small set of technologies. I will not keep changing
 stacks or adding tools without a clear reason.
 
-  -----------------------------------------------------------------------
-  Technology                          What I will use it for
-  ----------------------------------- -----------------------------------
-  JavaScript                          Learn the programming foundations
-                                      used by React Native
+  ---------------------------------------------------------------------
+  Technology                         What I will use it for
+  ---------------------------------- ----------------------------------
+  JavaScript                         Learn the programming foundations
+                                     used by React Native
 
-  TypeScript                          Write JavaScript with clear data
-                                      types
+  TypeScript                         Write JavaScript with clear data
+                                     types
 
-  React                               Understand components, props,
-                                      state, and hooks
+  React                              Understand components, props,
+                                     state, and hooks
 
-  React Native                        Build the Android app interface and
-                                      behaviour
+  React Native                       Build the Android app interface
+                                     and behaviour
 
-  Expo                                Set up and run React Native
-                                      projects more easily
+  Expo                               Set up and run React Native
+                                     projects more easily
 
-  NativeWind                          Style React Native components with
-                                      Tailwind-like utility classes
+  NativeWind                         Style React Native components with
+                                     Tailwind-like utility classes
 
-  Zustand                             Manage shared application state
+  Zustand                            Manage shared application state
 
-  Node.js                             Build the server-side part of the
-                                      application later
+  Node.js                            Build the server-side part of the
+                                     application later
 
-  MySQL                               Store application data in a
-                                      database
-  -----------------------------------------------------------------------
+  MySQL                              Store application data in a
+                                     database
+  ---------------------------------------------------------------------
 
 **Important:** Tailwind CSS is made for web development. For React
 Native, I will use **NativeWind**, which provides a Tailwind-style
@@ -80,16 +80,17 @@ Android phone
     |
     |  HTTPS requests
     v
-Node.js API
+Node.js + Express.js API
     |
     |  Database queries
     v
 MySQL database
 ```
 
-The mobile app will **not connect directly to MySQL**. The Node.js API
-will sit between the app and the database. This helps protect database
-credentials and lets the server check permissions and validate requests.
+The mobile app will **not connect directly to MySQL**. The Node.js +
+Express.js API will sit between the app and the database. This helps
+protect database credentials and lets the server check permissions and
+validate requests.
 
 ## 3. The Learning Roadmap
 
@@ -342,29 +343,33 @@ Topics will include:
 
 I will learn these topics as they become relevant to a project.
 
+**Learning order:** Node.js fundamentals first, Express.js next, then
+MySQL integration and the connection from the Android app to the API. I
+will not install or study Express.js during the first beginner lessons.
+
 ## 4. Project Ladder
 
 Each project will introduce a small number of new ideas. I will not
 build a large application before understanding the basics.
 
-  -----------------------------------------------------------------------
-  Project                             Main learning goals
-  ----------------------------------- -----------------------------------
-  1\. Counter App                     Components, button presses,
-                                      numbers, and state
+  ---------------------------------------------------------------------
+  Project                            Main learning goals
+  ---------------------------------- ----------------------------------
+  1\. Counter App                    Components, button presses,
+                                     numbers, and state
 
-  2\. Calculator                      Functions, conditions, operators,
-                                      and input
+  2\. Calculator                     Functions, conditions, operators,
+                                     and input
 
-  3\. To-Do App                       Arrays, objects, TypeScript, and
-                                      CRUD in the app
+  3\. To-Do App                      Arrays, objects, TypeScript, and
+                                     CRUD in the app
 
-  4\. Expense Tracker                 Multiple screens, navigation,
-                                      NativeWind, and Zustand
+  4\. Expense Tracker                Multiple screens, navigation,
+                                     NativeWind, and Zustand
 
-  5\. Shopping App                    API, Node.js, MySQL, products,
-                                      cart, and orders
-  -----------------------------------------------------------------------
+  5\. Shopping App                   API, Node.js, MySQL, products,
+                                     cart, and orders
+  ---------------------------------------------------------------------
 
 These are learning projects. I may build extra mini-exercises between
 them.
@@ -494,21 +499,21 @@ adb devices
 
 What they check:
 
-  -----------------------------------------------------------------------
-  Command                             Purpose
-  ----------------------------------- -----------------------------------
-  `node -v`                           Checks the installed Node.js
-                                      version
+  ---------------------------------------------------------------------
+  Command                            Purpose
+  ---------------------------------- ----------------------------------
+  `node -v`                          Checks the installed Node.js
+                                     version
 
-  `npm -v`                            Checks the installed npm version
+  `npm -v`                           Checks the installed npm version
 
-  `java -version`                     Checks the Java version available
-                                      in the terminal
+  `java -version`                    Checks the Java version available
+                                     in the terminal
 
-  `adb devices`                       Checks whether Android devices or
-                                      emulators are visible to Android
-                                      Debug Bridge
-  -----------------------------------------------------------------------
+  `adb devices`                      Checks whether Android devices or
+                                     emulators are visible to Android
+                                     Debug Bridge
+  ---------------------------------------------------------------------
 
 I will share the command results with my teacher. If a command fails, I
 will share the exact error instead of trying random fixes.
@@ -520,31 +525,31 @@ missing.
 
 These are the main resources for my learning journey:
 
-  -----------------------------------------------------------------------------------------------------------
-  Topic                               Official resource
-  ----------------------------------- -----------------------------------------------------------------------
-  JavaScript                          [MDN JavaScript
-                                      Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+  -----------------------------------------------------------------------------------------------
+  Topic                   Official resource
+  ----------------------- -----------------------------------------------------------------------
+  JavaScript              [MDN JavaScript
+                          Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
 
-  TypeScript                          [TypeScript
-                                      Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
+  TypeScript              [TypeScript
+                          Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
 
-  React                               [React Learn](https://react.dev/learn)
+  React                   [React Learn](https://react.dev/learn)
 
-  React Native                        [React Native Docs](https://reactnative.dev/docs/getting-started)
+  React Native            [React Native Docs](https://reactnative.dev/docs/getting-started)
 
-  Expo                                [Expo Docs](https://docs.expo.dev/)
+  Expo                    [Expo Docs](https://docs.expo.dev/)
 
-  NativeWind                          [NativeWind Docs](https://www.nativewind.dev/)
+  NativeWind              [NativeWind Docs](https://www.nativewind.dev/)
 
-  Zustand                             [Zustand Docs](https://zustand.docs.pmnd.rs/)
+  Zustand                 [Zustand Docs](https://zustand.docs.pmnd.rs/)
 
-  MySQL                               [MySQL Docs](https://dev.mysql.com/doc/)
+  MySQL                   [MySQL Docs](https://dev.mysql.com/doc/)
 
-  Node.js                             [Node.js Learn](https://nodejs.org/en/learn)
+  Node.js                 [Node.js Learn](https://nodejs.org/en/learn)
 
-  Express.js                          [Express Docs](https://expressjs.com/)
-  -----------------------------------------------------------------------------------------------------------
+  Express.js              [Express Docs](https://expressjs.com/)
+  -----------------------------------------------------------------------------------------------
 
 I will use the documentation that matches the version of each tool in my
 project.
