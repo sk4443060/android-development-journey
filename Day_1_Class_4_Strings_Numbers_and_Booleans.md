@@ -1,5 +1,5 @@
 
-# Day 1 – Class 4
+# Day 1 – Class 4:
 ## Phase 1: Programming Foundations with JavaScript
 ### Topic 3: Strings, Numbers and Booleans
 
