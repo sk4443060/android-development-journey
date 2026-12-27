@@ -7,6 +7,46 @@
 
 ------------------------------------------------------------------------
 
+## Index
+
+-   [1. My Goal](#1-my-goal)
+-   [2. My Selected Technology Stack](#2-my-selected-technology-stack)
+    -   [How the technologies will work
+        together](#how-the-technologies-will-work-together)
+-   [3. The Learning Roadmap](#3-the-learning-roadmap)
+    -   [Phase 1 --- Programming Foundations with
+        JavaScript](#phase-1-programming-foundations-with-javascript)
+    -   [Phase 2 --- TypeScript
+        Foundations](#phase-2-typescript-foundations)
+    -   [Phase 3 --- React Foundations](#phase-3-react-foundations)
+    -   [Phase 4 --- React Native and Android App
+        Basics](#phase-4-react-native-and-android-app-basics)
+    -   [Phase 5 --- NativeWind Styling](#phase-5-nativewind-styling)
+    -   [Phase 6 --- Zustand State
+        Management](#phase-6-zustand-state-management)
+    -   [Phase 7 --- MySQL Database
+        Foundations](#phase-7-mysql-database-foundations)
+    -   [Phase 8 --- Node.js and API
+        Integration](#phase-8-nodejs-and-api-integration)
+    -   [Phase 9 --- Professional App
+        Development](#phase-9-professional-app-development)
+-   [4. Project Ladder](#4-project-ladder)
+-   [5. How I Will Learn from Official
+    Documentation](#5-how-i-will-learn-from-official-documentation)
+    -   [Example: Adding a task to a
+        list](#example-adding-a-task-to-a-list)
+    -   [Documentation habits](#documentation-habits)
+-   [6. My Study Routine](#6-my-study-routine)
+-   [7. Rules I Will Follow](#7-rules-i-will-follow)
+-   [8. How My Teacher Will Guide Me](#8-how-my-teacher-will-guide-me)
+-   [9. My First Class --- Environment
+    Check](#9-my-first-class-environment-check)
+-   [10. Official Documentation Bookmark
+    List](#10-official-documentation-bookmark-list)
+-   [My Commitment](#my-commitment)
+
+------------------------------------------------------------------------
+
 ## 1. My Goal
 
 I want to become an independent mobile app developer.
@@ -525,31 +565,31 @@ missing.
 
 These are the main resources for my learning journey:
 
-  -----------------------------------------------------------------------------------------------
-  Topic                   Official resource
-  ----------------------- -----------------------------------------------------------------------
-  JavaScript              [MDN JavaScript
-                          Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+  -----------------------------------------------------------------------------------------
+  Topic             Official resource
+  ----------------- -----------------------------------------------------------------------
+  JavaScript        [MDN JavaScript
+                    Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
 
-  TypeScript              [TypeScript
-                          Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
+  TypeScript        [TypeScript
+                    Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
 
-  React                   [React Learn](https://react.dev/learn)
+  React             [React Learn](https://react.dev/learn)
 
-  React Native            [React Native Docs](https://reactnative.dev/docs/getting-started)
+  React Native      [React Native Docs](https://reactnative.dev/docs/getting-started)
 
-  Expo                    [Expo Docs](https://docs.expo.dev/)
+  Expo              [Expo Docs](https://docs.expo.dev/)
 
-  NativeWind              [NativeWind Docs](https://www.nativewind.dev/)
+  NativeWind        [NativeWind Docs](https://www.nativewind.dev/)
 
-  Zustand                 [Zustand Docs](https://zustand.docs.pmnd.rs/)
+  Zustand           [Zustand Docs](https://zustand.docs.pmnd.rs/)
 
-  MySQL                   [MySQL Docs](https://dev.mysql.com/doc/)
+  MySQL             [MySQL Docs](https://dev.mysql.com/doc/)
 
-  Node.js                 [Node.js Learn](https://nodejs.org/en/learn)
+  Node.js           [Node.js Learn](https://nodejs.org/en/learn)
 
-  Express.js              [Express Docs](https://expressjs.com/)
-  -----------------------------------------------------------------------------------------------
+  Express.js        [Express Docs](https://expressjs.com/)
+  -----------------------------------------------------------------------------------------
 
 I will use the documentation that matches the version of each tool in my
 project.
