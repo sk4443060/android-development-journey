@@ -1,5 +1,5 @@
 
-# Day 1 – Class 3
+# Day 1 – Class 2
 ## Phase 1: Programming Foundations with JavaScript
 ### Topic 2: Values and Variables
 
