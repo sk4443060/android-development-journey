@@ -1,4 +1,4 @@
-# Day 1 -- Class 2
+# Day 1 -- Class 1
 
 ## Phase 1: Programming Foundations with JavaScript
 
